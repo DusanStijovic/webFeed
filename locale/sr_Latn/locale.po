@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-11-19T11:05:34+00:00\n"
-"PO-Revision-Date: 2026-05-25 23:44+0000\n"
+"PO-Revision-Date: 2026-09-18 19:59+0000\n"
 "Last-Translator: lena bojcic <lenabojcicck@gmail.com>\n"
 "Language-Team: Serbian (latin) <http://translate.pkp.sfu.ca/projects/plugins/"
 "webFeed/sr_Latn/>\n"
@@ -20,9 +20,9 @@ msgstr "Web Feed dodatak"
 
 msgid "plugins.generic.webfeed.description"
 msgstr ""
-"Ovaj dodatak kreira RSS/Atom web syndication feeds za trenutni broj "
-"časopisa. <br> Dodatak takođe uključuje bočnu traku koja omogućava prikaz "
-"feed-ova na bočnoj traci."
+"Ovaj dodatak generiše RSS/Atom veb fidove za sindikaciju.<br>Dodatak takođe "
+"uključuje blok za bočnu traku koji vam omogućava prikazivanje linkova fida u "
+"bočnoj traci vaše aplikacije"
 
 msgid "plugins.generic.webfeed.settings"
 msgstr "Podešavanja"
@@ -30,24 +30,20 @@ msgstr "Podešavanja"
 msgid "plugins.generic.webfeed.settings.issue"
 msgstr "Prikaži linkove samo na stranici trenutnog broja."
 
-#, fuzzy
 msgid "plugins.generic.webfeed.settings.homepage"
-msgstr "Prikaži linkove samo na početnoj stranici i stranici trenutnog broja."
+msgstr "Prikaži linkove web feed-a samo na početnoj stranici."
 
-#, fuzzy
 msgid "plugins.generic.webfeed.settings.all"
-msgstr "Prikaži linkove na svim stranicama časopisa."
+msgstr "Prikaži linkove web feeda na svim stranicama aplikacije."
 
 msgid "plugins.generic.webfeed.settings.currentIssue"
 msgstr "Prikaži stavke trenutno objavljenog broja."
 
-#, fuzzy
 msgid "plugins.generic.webfeed.settings.recent"
-msgstr "Prikaži fiksni broj skorašnjih stavki."
+msgstr "Prikaži fiksni broj najnovijih publikacija."
 
-#, fuzzy
 msgid "plugins.generic.webfeed.settings.recentArticles"
-msgstr "poslednje objavljene stavke."
+msgstr "Broj publikacija za prikaz"
 
 msgid "plugins.generic.webfeed.settings.recentItemsRequired"
 msgstr "Unesite broj stavki koje će se prikazivati."
